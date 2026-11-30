@@ -1,0 +1,12 @@
+node_modules
+.next
+.pgdata
+.tools
+media
+.git
+.env
+.env.*
+!.env.example
+*.docx
+*.html
+tsconfig.tsbuildinfo
